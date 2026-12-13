@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+work_temp/
+output/
+*.mp4
+*.wav
+*.mp3
+*.pdf
+*.cbz
+.ipynb_checkpoints/
